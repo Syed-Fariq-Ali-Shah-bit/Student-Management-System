@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+
+Update Student
+
+{% endblock %}
+
+
+{% block content %}
+
+<h2>Update Student</h2>
+
+
+<form action="/update" method="POST">
+
+    <label>Student Name:</label>
+
+    <input
+        type="text"
+        name="name"
+        value="{{ searched_name }}"
+        required
+    >
+
+    <button type="submit">
+        Find Student
+    </button>
+
+</form>
+
+
+{% if student %}
+
+    <hr>
+
+    <h2>Student Found</h2>
+
+
+    <form action="/update" method="POST">
+
+        <input
+            type="hidden"
+            name="name"
+            value="{{ student['name'] }}"
+        >
+
+
+        <label>Age:</label>
+
+        <input
+            type="number"
+            name="age"
+            value="{{ student['age'] }}"
+            required
+        >
+
+        <br><br>
+
+
+        <label>Marks:</label>
+
+        <input
+            type="number"
+            name="mark"
+            value="{{ student['mark'] }}"
+            required
+        >
+
+        <br><br>
+
+
+        <button type="submit">
+            Update Student
+        </button>
+
+    </form>
+
+
+{% elif searched_name %}
+
+    <hr>
+
+    <h2>Student Not Found</h2>
+
+    <p>
+        No student named
+        <strong>{{ searched_name }}</strong>
+        exists.
+    </p>
+
+{% endif %}
+
+{% endblock %}

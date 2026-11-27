@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+
+Delete Student
+
+{% endblock %}
+
+
+{% block content %}
+
+<h2>Delete Student</h2>
+
+
+<form action="/delete" method="POST">
+
+    <label>Enter Student Name:</label>
+
+    <input
+        type="text"
+        name="name"
+        required
+    >
+
+    <button type="submit">
+        Delete Student
+    </button>
+
+</form>
+
+
+{% if deleted_student %}
+
+    <hr>
+
+    <h2>Student Deleted Successfully!</h2>
+
+    <p>
+        <strong>Name:</strong>
+        {{ deleted_student["name"] }}
+    </p>
+
+    <p>
+        <strong>Age:</strong>
+        {{ deleted_student["age"] }}
+    </p>
+
+    <p>
+        <strong>Marks:</strong>
+        {{ deleted_student["mark"] }}
+    </p>
+
+
+{% elif searched_name %}
+
+    <hr>
+
+    <h2>Student Not Found</h2>
+
+    <p>
+        No student named
+        <strong>{{ searched_name }}</strong>
+        exists.
+    </p>
+
+{% endif %}
+
+{% endblock %}

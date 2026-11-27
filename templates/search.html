@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+
+Search Student
+
+{% endblock %}
+
+
+{% block content %}
+
+<h2>Search Student</h2>
+
+
+<form action="/search" method="POST">
+
+    <label>Enter Student Name:</label>
+
+    <input
+        type="text"
+        name="name"
+        required
+    >
+
+    <button type="submit">
+        Search
+    </button>
+
+</form>
+
+
+{% if student %}
+
+    <hr>
+
+    <h2>Student Found!</h2>
+
+    <p>
+        <strong>Name:</strong>
+        {{ student["name"] }}
+    </p>
+
+    <p>
+        <strong>Age:</strong>
+        {{ student["age"] }}
+    </p>
+
+    <p>
+        <strong>Marks:</strong>
+        {{ student["mark"] }}
+    </p>
+
+
+{% elif searched_name %}
+
+    <hr>
+
+    <h2>Student Not Found</h2>
+
+    <p>
+        No student named
+        <strong>{{ searched_name }}</strong>
+        exists.
+    </p>
+
+{% endif %}
+
+{% endblock %}

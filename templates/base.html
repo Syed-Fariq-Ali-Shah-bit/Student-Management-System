@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        {% block title %}
+        Student Management System
+        {% endblock %}
+    </title>
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Student Management System</h1>
+
+        <nav>
+
+            <a href="/">
+                Home
+            </a>
+
+            |
+
+            <a href="/students">
+                Students
+            </a>
+
+            |
+
+            <a href="/search">
+                Search
+            </a>
+
+            |
+
+            <a href="/update">
+                Update
+            </a>
+
+            |
+
+            <a href="/delete">
+                Delete
+            </a>
+
+            |
+
+            <a href="/analysis">
+                Analysis
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <hr>
+
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+</body>
+
+</html>

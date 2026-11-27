@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+
+Student Analysis
+
+{% endblock %}
+
+
+{% block content %}
+
+<h2>Student Data Analysis</h2>
+
+
+{% if has_students %}
+
+
+<h3>Total Students</h3>
+
+<p>
+    {{ total }}
+</p>
+
+
+<h3>Average Marks</h3>
+
+<p>
+    {{ "%.2f"|format(average) }}
+</p>
+
+
+<h3>Highest Marks</h3>
+
+<p>
+    {{ highest_student["name"] }}
+    -
+    {{ highest_student["mark"] }}
+</p>
+
+
+<h3>Lowest Marks</h3>
+
+<p>
+    {{ lowest_student["name"] }}
+    -
+    {{ lowest_student["mark"] }}
+</p>
+
+
+<h3>Students Above Average</h3>
+
+{% if above_average %}
+
+    <ul>
+
+        {% for student in above_average %}
+
+            <li>
+                {{ student["name"] }}
+                -
+                {{ student["mark"] }}
+            </li>
+
+        {% endfor %}
+
+    </ul>
+
+{% else %}
+
+    <p>No students are above average.</p>
+
+{% endif %}
+
+
+<h3>Passing Students</h3>
+
+{% if passing %}
+
+    <ul>
+
+        {% for student in passing %}
+
+            <li>
+                {{ student["name"] }}
+                -
+                {{ student["mark"] }}
+            </li>
+
+        {% endfor %}
+
+    </ul>
+
+{% else %}
+
+    <p>No passing students.</p>
+
+{% endif %}
+
+
+<h3>Failing Students</h3>
+
+{% if failing %}
+
+    <ul>
+
+        {% for student in failing %}
+
+            <li>
+                {{ student["name"] }}
+                -
+                {{ student["mark"] }}
+            </li>
+
+        {% endfor %}
+
+    </ul>
+
+{% else %}
+
+    <p>No failing students.</p>
+
+{% endif %}
+
+
+{% else %}
+
+    <h3>No student data available.</h3>
+
+{% endif %}
+
+{% endblock %}

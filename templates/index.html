@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+
+Home
+
+{% endblock %}
+
+
+{% block content %}
+
+<h2>Welcome!</h2>
+
+<p>
+    Manage student records and analyze student performance.
+</p>
+
+
+<h3>Add Student</h3>
+
+<form action="/add" method="POST">
+
+    <label>Student Name:</label>
+
+    <input
+        type="text"
+        name="name"
+        required
+    >
+
+    <br><br>
+
+
+    <label>Student Age:</label>
+
+    <input
+        type="number"
+        name="age"
+        required
+    >
+
+    <br><br>
+
+
+    <label>Student Marks:</label>
+
+    <input
+        type="number"
+        name="mark"
+        required
+    >
+
+    <br><br>
+
+
+    <button type="submit">
+        Add Student
+    </button>
+
+</form>
+
+{% endblock %}

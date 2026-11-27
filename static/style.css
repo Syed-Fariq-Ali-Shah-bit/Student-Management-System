@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+
+/* Header */
+
+header {
+    background: #1f2937;
+    color: white;
+    padding: 20px 40px;
+}
+
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+
+h2 {
+    margin-bottom: 20px;
+}
+
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+/* Forms */
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+/* Buttons */
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+
+button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+
+th {
+    background: #1f2937;
+    color: white;
+}
+
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+
+/* Lists */
+
+ul {
+    background: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* Links */
+
+a {
+    color: #2563eb;
+}
+
+
+a:hover {
+    color: #1d4ed8;
+}
